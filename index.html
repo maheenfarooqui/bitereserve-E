@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BiteReserve</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- header -->
+     <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+    <div class="container">
+        <a class="navbar-brand" href="#">
+            <img src="assets/logo.png" alt="Logo" width="150" id="imgLogo">
+        </a>
+
+        <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto align-items-center"> <li class="nav-item">
+                    <a class="nav-link px-3 active" href="#">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link px-3" href="#ourMenue">Menu</a>
+                </li>
+                
+            </ul>
+        </div>
+    </div>
+</nav>
+<!-- hero -->
+ <section class="hero-section d-flex align-items-center" id="hero">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-6 py-5">
+                <span class="text-uppercase fw-bold text-orange mb-2 d-block small-title">
+                    Delicious Experience
+                </span>
+                <h1 class="display-3 fw-bold mb-3 main-headline">
+                    Skip the Wait, <br>
+                    <span class="text-red">Savor the Plate.</span>
+                </h1>
+                <p class="lead mb-4 text-secondary">
+                    Experience fine dining at your fingertips. Reserve a table <br> or order your favorite meals in seconds.
+                </p>
+                <div class="d-flex gap-3">
+                    <a href="#ourMenue" class="btn btn-red px-4 py-2 fw-bold">Order Online</a>
+                </div>
+            </div>
+
+            <div class="col-lg-6 text-center hero-logo-img">
+              
+            </div>
+        </div>
+    </div>
+</section>
+<!-- ourmenue -->
+ <section class="py-5 bg-white" id="ourMenue">
+    <div class="container" >
+        <div class="text-center mb-5">
+            <h2 class="display-5 fw-bold mb-3">Our <span class="text-red">Special Menu</span></h2>
+            <p class="text-muted mx-auto" style="max-width: 600px;">
+                From farm to table, we serve only the freshest ingredients crafted by our world-class chefs. Explore our diverse range of culinary delights.
+            </p>
+        </div>
+
+        <div class="d-flex justify-content-center gap-2 mb-5">
+            <button class="btn-red btn rounded-pill px-4" onclick="displayAll()">All</button>
+            <button class="btn-red btn rounded-pill px-4" onclick="displayCat(burgers)">Burgers</button>
+            <button class="btn-red btn rounded-pill px-4" onclick="displayCat(pizzas)">Pizzas</button>
+            <button class="btn-red btn rounded-pill px-4" onclick="displayCat(cakes)">Cakes</button>
+            <button class="btn-red btn rounded-pill px-4" onclick="displayCat(coffees)">Coffee</button>
+            <button class="btn-red btn rounded-pill px-4" onclick="displayCat(salads)">Salads</button>
+        </div>
+
+        <div class="row g-4" id="ourMenu">
+            
+
+           
+               
+    </div>
+    </div>
+</section>
+<!-- footer -->
+<footer class="py-4 border-top bg-white">
+    <div class="container">
+        <div class="row align-items-center">
+            
+            <div class="col-6 text-start">
+                <p class="mb-0 text-muted small">
+                    &copy; 2026 <span class="fw-bold text-dark">BiteReserve</span>. All Rights Reserved.
+                </p>
+            </div>
+
+            <div class="col-6 text-end">
+                <div class="d-inline-block text-center">
+                    <p class="small fw-bold text-uppercase mb-2 text-orange" style="letter-spacing: 1px;">Follow Us</p>
+                    <div class="social-icons d-flex gap-3 justify-content-end">
+                        <a href="#" class="social-link"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="social-link"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="bi bi-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+    <script src="app.js"></script>
+</body>
+</html>
