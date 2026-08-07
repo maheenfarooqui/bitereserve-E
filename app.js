@@ -42,7 +42,7 @@ var coffees = [
     new AllProducts("Hot Mocha", "Espresso with chocolate sauce and whipped cream.", "assets/mocha.jpg", "5.75")
 ];
 AllProducts.prototype.renderCard = function(){
-    return`<div class="col-md-6 col-lg-3">
+    return`<div class="col-md-6 col-lg-3 menu-card">
                 <div class="card h-100 border-0 shadow-sm selling-card">
                     <div class="position-relative overflow-hidden rounded-top-4">
                         <img src="${this.img}" class="card-img-top item-img" alt="Burger">
